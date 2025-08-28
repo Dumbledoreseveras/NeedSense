@@ -2,11 +2,22 @@
 
 ## Overview
 
-ShopSmart is an intelligent e-commerce platform featuring an AI-powered chat assistant that helps users find products through natural language conversations. The application combines a modern React frontend with an Express.js backend, offering multimodal interaction capabilities including text, image, and voice inputs for product discovery and recommendations.
+ShopSmart Chat SDK is a complete e-commerce chat solution featuring an AI-powered assistant that helps users find products through natural language conversations. The SDK supports both embedded widget integration and full-screen chat interfaces, offering multimodal interaction capabilities including text, image, and voice inputs for product discovery and recommendations.
 
 ## User Preferences
 
 Preferred communication style: Simple, everyday language.
+
+## Recent Changes (August 28, 2025)
+
+✓ Completed full chat SDK development with all requested features
+✓ Implemented multi-modal input support (text, image upload, voice recording)
+✓ Added multi-language voice support (English, Hindi, Arabic)
+✓ Created embedded widget mode for easy website integration
+✓ Built full-screen embedded chat interface
+✓ Fixed all TypeScript errors and deployment issues
+✓ Created comprehensive documentation and README
+✓ Prepared project for deployment with proper file structure
 
 ## System Architecture
 
